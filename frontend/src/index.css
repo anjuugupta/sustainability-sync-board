@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* @theme is a Tailwind CSS v4 directive - suppress linter warnings */
+/* stylelint-disable-next-line at-rule-no-unknown */
+@theme {
+  --color-snow-dark: #0f172a;
+  --color-snow-card: #1e293b;
+  --color-snow-accent: #38bdf8;
+  --color-snow-success: #22c55e;
+}
+
+body {
+  background-color: var(--color-snow-dark);
+  color: white;
+  font-family: system-ui, -apple-system, sans-serif;
+}
